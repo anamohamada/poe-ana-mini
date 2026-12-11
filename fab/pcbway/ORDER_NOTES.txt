@@ -1,0 +1,32 @@
+PCBWAY ORDER - poe-s3-mini rev 1
+================================
+
+FILES
+- poe-s3-mini-gerber.zip      : Gerbers (4 copper layers, mask, paste, silkscreen, outline .gm1) + Excellon drills (PTH / NPTH)
+- poe-s3-mini-BOM-PCBWay.xlsx : assembly BOM, 33 lines, 44 placements
+- poe-s3-mini-centroid.csv    : pick-and-place, mm, same origin as the Gerbers
+
+PCB OPTIONS
+- Size: 126.44 x 30 mm
+- Layers: 4 (F.Cu / In1 = GND / In2 = GND / B.Cu)
+- Thickness: 1.6 mm
+- Copper: 1 oz outer, 0.5 oz inner
+- Min track / space: 0.2 / 0.2 mm
+- Min hole: 0.3 mm
+- Solder mask: green, white silkscreen
+- Surface finish: ENIG preferred (HASL lead-free acceptable)
+- Vias: tented. Please plug or cover the 6 thermal vias in the exposed pad of U9.
+- Impedance control: YES
+
+IMPEDANCE CONTROL
+100 ohm differential on the Ethernet pairs (nets ETH_*), on the outer layers F.Cu and B.Cu, referenced to the solid GND planes In1/In2.
+The design uses 0.22 mm width and 0.20 mm gap. Please adjust width and gap to your stackup to reach 100 ohm +/-10 %, keeping 0.45 mm clearance to other copper.
+
+ASSEMBLY
+- Top side only. The bottom side has only test pads and silkscreen.
+- Through-hole: J1 and J7 (RJ45). All other parts are SMD.
+- Do NOT assemble: U8 (ESP32-S3 module) and its two 1x11 female sockets, which the customer fits. TP1-TP14 are bare test pads, not parts.
+- U9 exposed pad must be soldered (thermal).
+- C3 must be C0G/NP0 100 V. C4 and C5 must be 100 V rated.
+- Polarity: D3 cathode to VPOE. Check D1, D2, D4, D5 and D6 marks.
+- Please send an assembly preview / DFM confirmation before production, to check part rotations.

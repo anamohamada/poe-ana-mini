@@ -1,0 +1,14 @@
+.history/
+*-backups/
+*.kicad_prl
+*.lck
+.~lock.*#
+fp-info-cache
+_autosave-*
+.DS_Store
+# Rev 4 leftovers (large, not part of this board)
+Poe_p4.step
+Poe_p4_new.step
+ESP32-P4-ETH-datasheet.pdf
+# PCBWay quotes / correspondence
+fabrication/

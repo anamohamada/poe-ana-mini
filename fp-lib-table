@@ -1,0 +1,6 @@
+(fp_lib_table (version 7)
+  (lib (name "eth-led") (type "KiCad") (uri "${KIPRJMOD}/Libraries/eth-led.pretty") (options "") (descr ""))
+  (lib (name "AnalyzerRing") (type "KiCad") (uri "${KIPRJMOD}/Libraries/AnalyzerRing.pretty") (options "") (descr ""))
+  (lib (name "poe_v4") (type "KiCad") (uri "${KIPRJMOD}/Symbol _and_Footprint/filter.pretty") (options "") (descr ""))
+  (lib (name "PoeS3Mini") (type "KiCad") (uri "${KIPRJMOD}/Libraries/PoeS3Mini.pretty") (options "") (descr "poe-s3-mini footprints"))
+)

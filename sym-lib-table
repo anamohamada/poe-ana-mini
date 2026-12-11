@@ -1,0 +1,5 @@
+(sym_lib_table (version 7)
+  (lib (name "ether_with_led") (type "KiCad") (uri "${KIPRJMOD}/Libraries/SS-7488SC5-YG-PG4-BA.kicad_sym") (options "") (descr ""))
+  (lib (name "AnalyzerRing") (type "KiCad") (uri "${KIPRJMOD}/Libraries/AnalyzerRing.kicad_sym") (options "") (descr ""))
+  (lib (name "AnalyzerPower") (type "KiCad") (uri "${KIPRJMOD}/Libraries/AnalyzerPower.kicad_sym") (options "") (descr ""))
+)
